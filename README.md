@@ -73,6 +73,7 @@ The systems below are the ones I would walk a hiring manager through.
 
 | Project | Architecture and impact | Tech stack | Live / Code |
 | --- | --- | --- | --- |
+| [Notify Hub](https://github.com/melissamahfouf6-droid/notify-hub) | Accepts a business event once, then delivers it by WhatsApp, email, or a signed webhook. Timeouts retry; permanent failures can be replayed from the status page. | TypeScript, Fastify, BullMQ, Redis, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/notify-hub) |
 | [Zero-downtime deploy](https://github.com/melissamahfouf6-droid/zero-downtime-deploy) | Blue/green cutover for a containerized API. Traffic moves only after /health succeeds, and a failed release leaves the previous container in place. | Docker, Nginx, GitHub Actions, GHCR | [Code](https://github.com/melissamahfouf6-droid/zero-downtime-deploy) |
 | [Manazil](https://github.com/melissamahfouf6-droid/manazil) | Kuwait property listings in Arabic and English. Filters live in the URL, inquiries go to the listing agent, and drafts stay hidden behind Row Level Security. | Next.js, TypeScript, Supabase, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/manazil) |
 | [Sales order approval](https://github.com/melissamahfouf6-droid/sales-order-approval) | Prices an order in its original currency, locks the USD equivalent to the FX rate in force, and holds it for a manager, then finance. The audit log cannot be edited. | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/melissamahfouf6-droid/sales-order-approval) |
