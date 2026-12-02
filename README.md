@@ -26,11 +26,13 @@ The four systems below are the ones I would walk a hiring manager through.
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <img src="https://streak-stats.demolab.com?user=melissamahfouf6-droid&theme=github-dark&hide_border=true" alt="Contribution streak for melissamahfouf6-droid" width="100%" />
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=melissamahfouf6-droid&theme=github-dark&hide_border=true" alt="Contribution streak for melissamahfouf6-droid" />
     </td>
-    <td width="50%">
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=melissamahfouf6-droid&theme=github-compact&hide_border=true&bg_color=0d1117&color=8b949e&line=26a641&point=26a641&height=195" alt="Contribution activity for melissamahfouf6-droid" width="100%" />
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=melissamahfouf6-droid&theme=github-compact&hide_border=true&bg_color=0d1117&color=8b949e&line=26a641&point=26a641&height=220" alt="Contribution activity for melissamahfouf6-droid" width="100%" />
     </td>
   </tr>
 </table>
