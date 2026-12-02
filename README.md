@@ -4,7 +4,7 @@ I build production web applications, scalable APIs, and enterprise ERP systems.
 
 Based in Istanbul. Open to relocation in Kuwait and to remote roles across full-stack, DevOps, and ERP work.
 
-The four systems below are the ones I would walk a hiring manager through.
+The systems below are the ones I would walk a hiring manager through.
 
 <p>
   <a href="https://linkedin.com/in/melissa-mahfouf"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
@@ -73,6 +73,7 @@ The four systems below are the ones I would walk a hiring manager through.
 
 | Project | Architecture and impact | Tech stack | Live / Code |
 | --- | --- | --- | --- |
+| [Sales order approval](https://github.com/melissamahfouf6-droid/sales-order-approval) | Prices an order in its original currency, locks the USD equivalent to the FX rate in force, and holds it for a manager, then finance. The audit log cannot be edited. | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/melissamahfouf6-droid/sales-order-approval) |
 | [Parko](https://github.com/melissamahfouf6-droid/parko-application) | Bilingual parking product for Kuwait. Map, reservations, and a KWD wallet, with a deploy pipeline that rolls a release back when the health check fails. | Flutter, NestJS, SQLite, Kubernetes | [Code](https://github.com/melissamahfouf6-droid/parko-application) |
 | [Broker Client Onboarding](https://github.com/melissamahfouf6-droid/broker-client-onboarding) | Odoo 19 module that blocks live-account funding until KYC is approved and writes every decision to a log nobody can edit. | Odoo, Python, Docker, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/broker-client-onboarding) |
 | [Shifaa](https://github.com/melissamahfouf6-droid/shifaa) | Arabic-first healthcare client. Booking and medications on the device, and an emergency check that runs before any network call. | React Native, TypeScript, Expo | [Code](https://github.com/melissamahfouf6-droid/shifaa) |
