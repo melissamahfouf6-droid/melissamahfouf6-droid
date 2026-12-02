@@ -73,6 +73,7 @@ The systems below are the ones I would walk a hiring manager through.
 
 | Project | Architecture and impact | Tech stack | Live / Code |
 | --- | --- | --- | --- |
+| [Manazil](https://github.com/melissamahfouf6-droid/manazil) | Kuwait property listings in Arabic and English. Filters live in the URL, inquiries go to the listing agent, and drafts stay hidden behind Row Level Security. | Next.js, TypeScript, Supabase, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/manazil) |
 | [Sales order approval](https://github.com/melissamahfouf6-droid/sales-order-approval) | Prices an order in its original currency, locks the USD equivalent to the FX rate in force, and holds it for a manager, then finance. The audit log cannot be edited. | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/melissamahfouf6-droid/sales-order-approval) |
 | [Parko](https://github.com/melissamahfouf6-droid/parko-application) | Bilingual parking product for Kuwait. Map, reservations, and a KWD wallet, with a deploy pipeline that rolls a release back when the health check fails. | Flutter, NestJS, SQLite, Kubernetes | [Code](https://github.com/melissamahfouf6-droid/parko-application) |
 | [Broker Client Onboarding](https://github.com/melissamahfouf6-droid/broker-client-onboarding) | Odoo 19 module that blocks live-account funding until KYC is approved and writes every decision to a log nobody can edit. | Odoo, Python, Docker, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/broker-client-onboarding) |
