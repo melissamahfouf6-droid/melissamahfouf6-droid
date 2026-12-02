@@ -73,6 +73,7 @@ The systems below are the ones I would walk a hiring manager through.
 
 | Project | Architecture and impact | Tech stack | Live / Code |
 | --- | --- | --- | --- |
+| [Meridian](https://github.com/melissamahfouf6-droid/meridian-watch) | Configures a watch while the camera moves through the piece. Case, dial, and strap change on the same geometry, and the studio shot hands the camera to orbit. | TypeScript, React Three Fiber, Three.js, GSAP | [Code](https://github.com/melissamahfouf6-droid/meridian-watch) |
 | [Notify Hub](https://github.com/melissamahfouf6-droid/notify-hub) | Accepts a business event once, then delivers it by WhatsApp, email, or a signed webhook. Timeouts retry; permanent failures can be replayed from the status page. | TypeScript, Fastify, BullMQ, Redis, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/notify-hub) |
 | [Zero-downtime deploy](https://github.com/melissamahfouf6-droid/zero-downtime-deploy) | Blue/green cutover for a containerized API. Traffic moves only after /health succeeds, and a failed release leaves the previous container in place. | Docker, Nginx, GitHub Actions, GHCR | [Code](https://github.com/melissamahfouf6-droid/zero-downtime-deploy) |
 | [Manazil](https://github.com/melissamahfouf6-droid/manazil) | Kuwait property listings in Arabic and English. Filters live in the URL, inquiries go to the listing agent, and drafts stay hidden behind Row Level Security. | Next.js, TypeScript, Supabase, PostgreSQL | [Code](https://github.com/melissamahfouf6-droid/manazil) |
